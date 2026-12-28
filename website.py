@@ -1,5 +1,5 @@
 import fastf1
-fastf1.set_log_level("WARNING")
+fastf1.set_log_level("DEBUG")
 
 import matplotlib.pyplot as plt
 import numpy as np
